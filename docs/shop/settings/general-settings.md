@@ -45,7 +45,7 @@ Identity and contact details printed on receipts and reports.
 | **Tax registration no.** | Your tax or VAT number. |
 | **Phone**, **Email**, **Website** | Contact details. |
 | **Street**, **Unit / suite**, **City**, **State / region**, **Postal code** | Your address. |
-| **Country** | Required. United States, United Kingdom, India, Canada, Australia, Germany, France, United Arab Emirates, Singapore or Other. |
+| **Country** | Required. Pick from the countries the platform has switched on. |
 
 ## Brand
 
@@ -66,7 +66,7 @@ How prices are written and the tax added at checkout.
 | Field | What it does |
 | --- | --- |
 | **Regional presets** | One click fills the currency format for **US**, **Euro**, **UK** or **India**. You can adjust anything afterwards. |
-| **Currency** | USD, EUR, GBP or INR. |
+| **Currency** | Pick from the currencies the platform has switched on. Choosing one fills in its usual symbol. |
 | **Symbol** | The currency symbol shown with amounts (up to 6 characters). |
 | **Thousands separator** | Comma (1,234), Dot (1.234), Space (1 234) or None (1234). |
 | **Decimal separator** | Dot (12.50) or Comma (12,50). |

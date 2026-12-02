@@ -49,7 +49,7 @@ If the server stops the update partway through, for example on a time limit or a
 Build the package on your development copy with:
 
 ```bash
-php artisan update:package 1.1.0 --since=v1.0.0
+php artisan update:package 1.0.2 --since=v1.0.1
 ```
 
 - `--since` is the git tag or commit of the version your customers run. Every file changed since then goes in.

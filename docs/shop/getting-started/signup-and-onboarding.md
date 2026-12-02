@@ -52,7 +52,7 @@ If you came from a pricing page link with a plan in it, that plan is preselected
 | Business name | Required. Names your business everywhere. Defaults to "your name's business". |
 | Business type | Required. Pick from the list. |
 | Phone | Required. |
-| Country | Required. |
+| Country | Required. Lists the countries the platform has switched on. |
 | State | Optional. |
 | Address | Optional. |
 

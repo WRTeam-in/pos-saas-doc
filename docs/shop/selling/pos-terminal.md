@@ -39,6 +39,8 @@ Each cashier can have one open register per branch, so several cashiers can sell
 - Products appear 60 at a time and more load as you scroll. Search always covers the whole catalogue. Sold-out products are hidden while browsing but still found by search.
 - Type a count and `*` before a code to add several, for example `3*CODE`.
 - A barcode scanner works wherever the cursor is, not only in the scan box. If a window such as payment or a note is open, the till asks you to close it first. Scanning on the **Sale completed!** screen starts the next sale with that item.
+- A scanned item goes straight into the cart. The product list stays still and the search box stays empty. If the barcode is not found, the code is left in the search box so you can check it.
+- Typing in the search box filters the product list a moment after you stop typing.
 
 The cart shows each line, the **Subtotal**, the discounts (**Item discounts** and **Order discount** are shown separately when they apply), **Tax** and the **Grand Total**. A discounted line shows its unit price struck through. The keyboard icon at the top of the cart lists the keys for working on cart lines. Discounts come from your [discount rules](../pricing/discount-rules.md); prices follow the customer's [price list](../pricing/price-lists.md) when one applies.
 

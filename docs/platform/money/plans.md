@@ -34,7 +34,7 @@ Click **New plan**, or **Edit** on a row.
 |---|---|
 | Name | Shown to businesses |
 | Code | Short id: lowercase letters, numbers, `-` and `_`. Set once; cannot be changed later |
-| Currency | The plan's currency. Payments are never converted |
+| Currency | The plan's currency, from the currencies that are on in [Countries and currencies](../settings/countries-and-currencies.md). Payments are never converted |
 | Monthly price, Yearly price | Prices in that currency, up to 2 decimals |
 | Trial days | Length of the trial for the trial plan |
 | Sort order | Lower numbers are shown first |

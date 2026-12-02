@@ -5,6 +5,18 @@ description: Release history.
 
 # Changelog
 
+## Version 1.0.1 - 2 December 2026
+
+**New**
+
+- Countries page for the Super Admin: import countries from the built-in list, rename them, switch them on or off, or delete unused ones.
+- Currencies page for the Super Admin: every two-decimal currency, with editable names and symbols and an on/off switch.
+- Shop settings, sign-up, the setup wizard, customers and suppliers now use these lists.
+
+**Improved**
+
+- Scanning a barcode on the POS screen adds the item straight to the cart while the product list stays steady.
+
 ## Version 1.0.0 - 27 November 2026
 
 First release.

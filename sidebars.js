@@ -130,6 +130,7 @@ module.exports = {
       label: 'Settings',
       items: [
         'platform/settings/general-settings',
+        'platform/settings/countries-and-currencies',
         'platform/settings/legal-pages',
         'platform/settings/mail-templates',
         'platform/settings/languages',

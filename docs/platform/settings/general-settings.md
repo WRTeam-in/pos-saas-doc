@@ -54,7 +54,7 @@ Starting values for a business created at sign-up.
 
 | Field | What it does |
 |---|---|
-| Default currency | Currency of new businesses |
+| Default currency | Currency of new businesses. Lists the currencies that are on in [Countries and currencies](./countries-and-currencies.md) |
 | Default timezone | Used when the visitor's browser does not report one |
 
 ## Sign-up
